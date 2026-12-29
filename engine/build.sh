@@ -13,7 +13,7 @@
 set -euo pipefail
 
 HIVEMIND_REPO="https://github.com/aminwoo/hivemind.git"
-HIVEMIND_COMMIT="5a418f18cbddb57342274f609fb4beaf026785e7"
+HIVEMIND_COMMIT="dd1e52effe3a053689bc406ff1607a4551b6800b"
 NETWORK_REPO="aminwoo/bughouse-twin-s-clock"
 NETWORK_FILE="twin-s-clock.onnx"
 
